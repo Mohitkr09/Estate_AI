@@ -1,4 +1,4 @@
-.env
+
 # Logs
 logs
 *.log
@@ -26,4 +26,3 @@ dist-ssr
 
 
 .env
-vercel.json
